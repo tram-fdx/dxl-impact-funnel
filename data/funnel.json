@@ -1,11 +1,11 @@
 {
  "kind": "funnel",
  "derived": true,
- "generated_at": "2026-11-30T03:59:35Z",
- "as_of": "2026-11-30",
- "hubspot_provenance": "Automated read on 2026-11-30 via HubSpot CRM Search API (pipeline v1), DXL filters from config/hubspot.json.",
+ "generated_at": "2026-12-01T11:33:34Z",
+ "as_of": "2026-12-01",
+ "hubspot_provenance": "Automated read on 2026-12-01 via HubSpot CRM Search API (pipeline v1), DXL filters from config/hubspot.json.",
  "anomalies": [
-  "HubSpot: 0 contacts match the DXL contact filter on 2026-11-30 - contact metrics stay null.",
+  "HubSpot: 0 contacts match the DXL contact filter on 2026-12-01 - contact metrics stay null.",
   "No DXL deal filter configured (deals have no DXL/FDX discriminator) - deal metrics are null."
  ],
  "weeks": [
@@ -511,14 +511,14 @@
   },
   {
    "w": "2026-11-23",
-   "mkt_days": 6,
+   "mkt_days": 7,
    "mkt": {
-    "views": 570,
-    "fb_views": 496,
+    "views": 575,
+    "fb_views": 501,
     "ig_views": 74,
-    "fb_visits": 35,
+    "fb_visits": 39,
     "interactions": 11,
-    "video3s": 38
+    "video3s": 40
    },
    "hs": {
     "deals_created": null,
@@ -562,59 +562,59 @@
  ],
  "window28": {
   "social_views": {
-   "d": "2026-11-30",
-   "v": 4211
+   "d": "2026-12-01",
+   "v": 4089
   },
   "fb_views": {
-   "d": "2026-11-30",
-   "v": 2546
+   "d": "2026-12-01",
+   "v": 2460
   },
   "ig_views": {
-   "d": "2026-11-30",
-   "v": 664
+   "d": "2026-12-01",
+   "v": 628
   },
   "yt_views": {
-   "d": "2026-11-30",
+   "d": "2026-12-01",
    "v": 299
   },
   "li_impressions": {
-   "d": "2026-11-30",
+   "d": "2026-12-01",
    "v": 702
   },
   "li_page_views": {
-   "d": "2026-11-30",
+   "d": "2026-12-01",
    "v": 20
   },
   "fb_visits": {
-   "d": "2026-11-30",
-   "v": 261
+   "d": "2026-12-01",
+   "v": 262
   },
   "fb_interactions": {
-   "d": "2026-11-30",
-   "v": 92
+   "d": "2026-12-01",
+   "v": 90
   },
   "ga4_sessions": {
-   "d": "2026-11-30",
-   "v": 619
+   "d": "2026-12-01",
+   "v": 595
   },
   "ga4_users": {
-   "d": "2026-11-30",
-   "v": 516
+   "d": "2026-12-01",
+   "v": 495
   },
   "ga4_key_events": {
-   "d": "2026-11-30",
+   "d": "2026-12-01",
    "v": 1
   },
   "gsc_clicks": {
-   "d": "2026-11-30",
-   "v": 52
+   "d": "2026-12-01",
+   "v": 51
   },
   "gsc_impressions": {
-   "d": "2026-11-30",
-   "v": 6872
+   "d": "2026-12-01",
+   "v": 7019
   },
   "ahrefs_ai_citations": {
-   "d": "2026-11-30",
+   "d": "2026-12-01",
    "v": 33
   }
  },
@@ -748,7 +748,8 @@
   "2026-10-26",
   "2026-11-02",
   "2026-11-09",
-  "2026-11-16"
+  "2026-11-16",
+  "2026-11-23"
  ],
  "open_pipeline": [],
  "pipeline_totals": null,
@@ -893,6 +894,12 @@
   },
   {
    "date": "2026-11-30",
+   "open_pipeline": [],
+   "lifecycle": null,
+   "contact_source_total": null
+  },
+  {
+   "date": "2026-12-01",
    "open_pipeline": [],
    "lifecycle": null,
    "contact_source_total": null
