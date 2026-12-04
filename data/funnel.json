@@ -1,7 +1,7 @@
 {
  "kind": "funnel",
  "derived": true,
- "generated_at": "2026-12-03T22:01:34Z",
+ "generated_at": "2026-12-04T11:29:10Z",
  "as_of": "2026-12-04",
  "hubspot_provenance": "Automated read on 2026-12-04 via HubSpot CRM Search API (pipeline v1), DXL filters from config/hubspot.json.",
  "anomalies": [
@@ -607,11 +607,11 @@
   },
   "gsc_clicks": {
    "d": "2026-12-04",
-   "v": 48
+   "v": 49
   },
   "gsc_impressions": {
    "d": "2026-12-04",
-   "v": 7153
+   "v": 7508
   },
   "ahrefs_ai_citations": {
    "d": "2026-12-04",
