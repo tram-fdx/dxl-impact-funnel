@@ -1,11 +1,11 @@
 {
  "kind": "funnel",
  "derived": true,
- "generated_at": "2026-12-07T04:02:16Z",
- "as_of": "2026-12-07",
- "hubspot_provenance": "Automated read on 2026-12-07 via HubSpot CRM Search API (pipeline v1), DXL filters from config/hubspot.json.",
+ "generated_at": "2027-01-01T03:34:21Z",
+ "as_of": "2027-01-01",
+ "hubspot_provenance": "Automated read on 2027-01-01 via HubSpot CRM Search API (pipeline v1), DXL filters from config/hubspot.json.",
  "anomalies": [
-  "HubSpot: 0 contacts match the DXL contact filter on 2026-12-07 - contact metrics stay null.",
+  "HubSpot: 0 contacts match the DXL contact filter on 2027-01-01 - contact metrics stay null.",
   "No DXL deal filter configured (deals have no DXL/FDX discriminator) - deal metrics are null."
  ],
  "weeks": [
@@ -463,11 +463,11 @@
    "w": "2026-11-09",
    "mkt_days": 7,
    "mkt": {
-    "views": 951,
+    "views": 999,
     "fb_views": 717,
-    "ig_views": 234,
+    "ig_views": 282,
     "fb_visits": 57,
-    "interactions": 48,
+    "interactions": 39,
     "video3s": 64
    },
    "hs": {
@@ -488,11 +488,11 @@
    "w": "2026-11-16",
    "mkt_days": 7,
    "mkt": {
-    "views": 604,
+    "views": 661,
     "fb_views": 489,
-    "ig_views": 115,
+    "ig_views": 172,
     "fb_visits": 37,
-    "interactions": 17,
+    "interactions": 21,
     "video3s": 20
    },
    "hs": {
@@ -513,11 +513,11 @@
    "w": "2026-11-23",
    "mkt_days": 7,
    "mkt": {
-    "views": 575,
+    "views": 639,
     "fb_views": 501,
-    "ig_views": 74,
+    "ig_views": 138,
     "fb_visits": 39,
-    "interactions": 11,
+    "interactions": 4,
     "video3s": 40
    },
    "hs": {
@@ -536,14 +536,14 @@
   },
   {
    "w": "2026-11-30",
-   "mkt_days": 6,
+   "mkt_days": 7,
    "mkt": {
-    "views": 1161,
-    "fb_views": 778,
-    "ig_views": 383,
-    "fb_visits": 42,
-    "interactions": 61,
-    "video3s": 186
+    "views": 1554,
+    "fb_views": 967,
+    "ig_views": 587,
+    "fb_visits": 65,
+    "interactions": 58,
+    "video3s": 202
    },
    "hs": {
     "deals_created": null,
@@ -561,14 +561,89 @@
   },
   {
    "w": "2026-12-07",
-   "mkt_days": 0,
+   "mkt_days": 7,
    "mkt": {
-    "views": null,
-    "fb_views": null,
-    "ig_views": null,
-    "fb_visits": null,
-    "interactions": null,
-    "video3s": null
+    "views": 1147,
+    "fb_views": 733,
+    "ig_views": 414,
+    "fb_visits": 87,
+    "interactions": 63,
+    "video3s": 157
+   },
+   "hs": {
+    "deals_created": null,
+    "deals_created_amt": null,
+    "won": null,
+    "won_amt": null,
+    "lost": null,
+    "lost_not_interested": null,
+    "lost_inhouse": null,
+    "lost_competitor": null,
+    "contacts_offline": null,
+    "contacts_direct": null,
+    "meetings": null
+   }
+  },
+  {
+   "w": "2026-12-14",
+   "mkt_days": 7,
+   "mkt": {
+    "views": 832,
+    "fb_views": 697,
+    "ig_views": 135,
+    "fb_visits": 38,
+    "interactions": 34,
+    "video3s": 93
+   },
+   "hs": {
+    "deals_created": null,
+    "deals_created_amt": null,
+    "won": null,
+    "won_amt": null,
+    "lost": null,
+    "lost_not_interested": null,
+    "lost_inhouse": null,
+    "lost_competitor": null,
+    "contacts_offline": null,
+    "contacts_direct": null,
+    "meetings": null
+   }
+  },
+  {
+   "w": "2026-12-21",
+   "mkt_days": 7,
+   "mkt": {
+    "views": 361,
+    "fb_views": 308,
+    "ig_views": 53,
+    "fb_visits": 4,
+    "interactions": 19,
+    "video3s": 34
+   },
+   "hs": {
+    "deals_created": null,
+    "deals_created_amt": null,
+    "won": null,
+    "won_amt": null,
+    "lost": null,
+    "lost_not_interested": null,
+    "lost_inhouse": null,
+    "lost_competitor": null,
+    "contacts_offline": null,
+    "contacts_direct": null,
+    "meetings": null
+   }
+  },
+  {
+   "w": "2026-12-28",
+   "mkt_days": 3,
+   "mkt": {
+    "views": 62,
+    "fb_views": 61,
+    "ig_views": 1,
+    "fb_visits": 3,
+    "interactions": 0,
+    "video3s": 2
    },
    "hs": {
     "deals_created": null,
@@ -587,60 +662,60 @@
  ],
  "window28": {
   "social_views": {
-   "d": "2026-12-07",
-   "v": 4195
+   "d": "2027-01-01",
+   "v": 3903
   },
   "fb_views": {
-   "d": "2026-12-07",
-   "v": 2569
+   "d": "2027-01-01",
+   "v": 2339
   },
   "ig_views": {
-   "d": "2026-12-07",
-   "v": 820
+   "d": "2027-01-01",
+   "v": 815
   },
   "yt_views": {
-   "d": "2026-12-07",
-   "v": 100
-  },
-  "li_impressions": {
-   "d": "2026-12-07",
-   "v": 706
-  },
-  "li_page_views": {
-   "d": "2026-12-07",
-   "v": 22
-  },
-  "fb_visits": {
-   "d": "2026-12-07",
-   "v": 211
-  },
-  "fb_interactions": {
-   "d": "2026-12-07",
-   "v": 100
-  },
-  "ga4_sessions": {
-   "d": "2026-12-07",
-   "v": 618
-  },
-  "ga4_users": {
-   "d": "2026-12-07",
-   "v": 530
-  },
-  "ga4_key_events": {
-   "d": "2026-12-07",
-   "v": 1
-  },
-  "gsc_clicks": {
-   "d": "2026-12-07",
+   "d": "2027-01-01",
    "v": 50
   },
+  "li_impressions": {
+   "d": "2027-01-01",
+   "v": 699
+  },
+  "li_page_views": {
+   "d": "2027-01-01",
+   "v": 60
+  },
+  "fb_visits": {
+   "d": "2027-01-01",
+   "v": 162
+  },
+  "fb_interactions": {
+   "d": "2027-01-01",
+   "v": 102
+  },
+  "ga4_sessions": {
+   "d": "2027-01-01",
+   "v": 640
+  },
+  "ga4_users": {
+   "d": "2027-01-01",
+   "v": 578
+  },
+  "ga4_key_events": {
+   "d": "2027-01-01",
+   "v": 0
+  },
+  "gsc_clicks": {
+   "d": "2027-01-01",
+   "v": 38
+  },
   "gsc_impressions": {
-   "d": "2026-12-07",
-   "v": 7808
+   "d": "2027-01-01",
+   "v": 9315
   },
   "ahrefs_ai_citations": {
-   "d": "2026-12-07",
-   "v": 39
+   "d": "2027-01-01",
+   "v": 42
   }
  },
  "correlations": [
@@ -774,7 +849,11 @@
   "2026-11-02",
   "2026-11-09",
   "2026-11-16",
-  "2026-11-23"
+  "2026-11-23",
+  "2026-11-30",
+  "2026-12-07",
+  "2026-12-14",
+  "2026-12-21"
  ],
  "open_pipeline": [],
  "pipeline_totals": null,
@@ -955,6 +1034,12 @@
   },
   {
    "date": "2026-12-07",
+   "open_pipeline": [],
+   "lifecycle": null,
+   "contact_source_total": null
+  },
+  {
+   "date": "2027-01-01",
    "open_pipeline": [],
    "lifecycle": null,
    "contact_source_total": null
